@@ -47,8 +47,8 @@
 ### 方式一：本地开发 / Node 直接运行
 
 ```bash
-git clone https://github.com/<your-username>/lumen-workbench.git
-cd lumen-workbench
+git clone https://github.com/<your-username>/lumen-desk.git
+cd lumen-desk
 
 cp .env.example .env
 npm install
