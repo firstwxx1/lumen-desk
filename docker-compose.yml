@@ -1,0 +1,25 @@
+services:
+  lumen-workbench:
+    build: .
+    image: lumen-workbench:latest
+    container_name: lumen-workbench
+    restart: unless-stopped
+    # 严格绑定本机回环，通过宿主机 Caddy / Nginx / OpenResty 反代暴露 HTTPS
+    ports:
+      - "127.0.0.1:3080:3080"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "3080"
+      NODE_OPTIONS: "--max-old-space-size=320"
+    volumes:
+      - ./data:/app/data
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

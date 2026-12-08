@@ -1,0 +1,40 @@
+{
+  "name": "lumen-workbench",
+  "version": "3.0.0",
+  "description": "Self-hosted personal developer & AI operations workbench with Zero-Trust AES-256-GCM Secret Vault, AI API Lab, Multi-Provider Quota Monitor, and Offline Toolbox.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "workbench",
+    "self-hosted",
+    "secret-vault",
+    "aes-256-gcm",
+    "ai-dashboard",
+    "quota-monitor",
+    "devops",
+    "react",
+    "vite"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/prodServer.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.6",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.6",
+    "vite": "^6.1.0"
+  }
+}

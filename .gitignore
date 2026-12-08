@@ -1,0 +1,17 @@
+node_modules/
+dist/
+data/
+/data/
+.env
+.env.*
+!.env.example
+*.enc.json
+*.pem
+*.key
+*.p12
+*.log
+*.bak*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
